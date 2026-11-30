@@ -1,0 +1,4 @@
+# Optional benchmark environment tested in the archived Windows setup.
+docker==7.2.0
+pyarrow==26.0.1
+swebench @ git+https://github.com/SWE-bench/SWE-bench.git@02e7a74ffd0b707aab73d203fe87bdc7c76afc8e

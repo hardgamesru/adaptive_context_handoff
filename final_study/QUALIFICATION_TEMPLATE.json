@@ -1,0 +1,17 @@
+{
+  "environment": {
+    "evaluatorImage": "REPLACE_WITH_PINNED_IMAGE",
+    "evaluatorCommit": "REPLACE_WITH_PINNED_EVALUATOR_COMMIT",
+    "privateInstanceHash": "REPLACE_WITH_PRIVATE_DESCRIPTOR_SHA256",
+    "codingRuntimeHash": "REPLACE_WITH_RUNTIME_OBJECT_SHA256",
+    "packagingLockHash": null
+  },
+  "base": {
+    "result": {"path": "REPLACE_WITH_HOST_BASE_RESULT", "sha256": "REPLACE"},
+    "output": {"path": "REPLACE_WITH_HOST_BASE_TEST_OUTPUT", "sha256": "REPLACE"}
+  },
+  "gold": {
+    "result": {"path": "REPLACE_WITH_HOST_GOLD_RESULT", "sha256": "REPLACE"},
+    "output": {"path": "REPLACE_WITH_HOST_GOLD_TEST_OUTPUT", "sha256": "REPLACE"}
+  }
+}
