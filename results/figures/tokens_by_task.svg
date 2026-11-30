@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 592" role="img">
+<title>Total tokens by task</title><desc>Final live evaluation · 4 matched SymPy tasks · successors only. tokens including cached input.</desc>
+<rect width="860" height="592" fill="#fff"/>
+<text x="24" y="32" font-family="sans-serif" font-size="22" text-anchor="start" fill="#172634">Total tokens by task</text>
+<text x="24" y="58" font-family="sans-serif" font-size="13" text-anchor="start" fill="#172634">Final live evaluation · 4 matched SymPy tasks · successors only</text>
+<text x="24" y="105" font-family="sans-serif" font-size="14" text-anchor="start" fill="#172634">SymPy-18698</text>
+<text x="238" y="106" font-family="sans-serif" font-size="12" text-anchor="end" fill="#172634">B4-v02</text>
+<rect x="250" y="92" width="166.058" height="18" fill="#48667f"/>
+<text x="425.05824303441995" y="106" font-family="sans-serif" font-size="13" text-anchor="start" fill="#172634">352,901</text>
+<text x="238" y="137" font-family="sans-serif" font-size="12" text-anchor="end" fill="#172634">M1-v02</text>
+<rect x="250" y="123" width="116.591" height="18" fill="#9b6134"/>
+<text x="375.59053136604985" y="137" font-family="sans-serif" font-size="13" text-anchor="start" fill="#172634">247,774</text>
+<text x="238" y="168" font-family="sans-serif" font-size="12" text-anchor="end" fill="#172634">M1-v03</text>
+<rect x="250" y="154" width="129.252" height="18" fill="#197970"/>
+<text x="388.25214242289064" y="168" font-family="sans-serif" font-size="13" text-anchor="start" fill="#172634">274,682</text>
+<text x="24" y="215" font-family="sans-serif" font-size="14" text-anchor="start" fill="#172634">SymPy-13031</text>
+<text x="238" y="216" font-family="sans-serif" font-size="12" text-anchor="end" fill="#172634">B4-v02</text>
+<rect x="250" y="202" width="325.132" height="18" fill="#48667f"/>
+<text x="584.132083923876" y="216" font-family="sans-serif" font-size="13" text-anchor="start" fill="#172634">690,959</text>
+<text x="238" y="247" font-family="sans-serif" font-size="12" text-anchor="end" fill="#172634">M1-v02</text>
+<rect x="250" y="233" width="500.000" height="18" fill="#9b6134"/>
+<text x="759.0" y="247" font-family="sans-serif" font-size="13" text-anchor="start" fill="#172634">1,062,582</text>
+<text x="238" y="278" font-family="sans-serif" font-size="12" text-anchor="end" fill="#172634">M1-v03</text>
+<rect x="250" y="264" width="235.539" height="18" fill="#197970"/>
+<text x="494.5389984020057" y="278" font-family="sans-serif" font-size="13" text-anchor="start" fill="#172634">500,559</text>
+<text x="24" y="325" font-family="sans-serif" font-size="14" text-anchor="start" fill="#172634">SymPy-13551</text>
+<text x="238" y="326" font-family="sans-serif" font-size="12" text-anchor="end" fill="#172634">B4-v02</text>
+<rect x="250" y="312" width="112.800" height="18" fill="#48667f"/>
+<text x="371.79976510048164" y="326" font-family="sans-serif" font-size="13" text-anchor="start" fill="#172634">239,718</text>
+<text x="238" y="357" font-family="sans-serif" font-size="12" text-anchor="end" fill="#172634">M1-v02</text>
+<rect x="250" y="343" width="82.194" height="18" fill="#9b6134"/>
+<text x="341.19365658368014" y="357" font-family="sans-serif" font-size="13" text-anchor="start" fill="#172634">174,675</text>
+<text x="238" y="388" font-family="sans-serif" font-size="12" text-anchor="end" fill="#172634">M1-v03</text>
+<rect x="250" y="374" width="89.138" height="18" fill="#197970"/>
+<text x="348.1380618154646" y="388" font-family="sans-serif" font-size="13" text-anchor="start" fill="#172634">189,433</text>
+<text x="24" y="435" font-family="sans-serif" font-size="14" text-anchor="start" fill="#172634">SymPy-13974</text>
+<text x="238" y="436" font-family="sans-serif" font-size="12" text-anchor="end" fill="#172634">B4-v02</text>
+<rect x="250" y="422" width="226.922" height="18" fill="#48667f"/>
+<text x="485.9217810954825" y="436" font-family="sans-serif" font-size="13" text-anchor="start" fill="#172634">482,246</text>
+<text x="238" y="467" font-family="sans-serif" font-size="12" text-anchor="end" fill="#172634">M1-v02</text>
+<rect x="250" y="453" width="217.440" height="18" fill="#9b6134"/>
+<text x="476.4401599123644" y="467" font-family="sans-serif" font-size="13" text-anchor="start" fill="#172634">462,096</text>
+<text x="238" y="498" font-family="sans-serif" font-size="12" text-anchor="end" fill="#172634">M1-v03</text>
+<rect x="250" y="484" width="223.571" height="18" fill="#197970"/>
+<text x="482.57098087488777" y="498" font-family="sans-serif" font-size="13" text-anchor="start" fill="#172634">475,125</text>
+<line x1="250" y1="87" x2="250" y2="504" stroke="#617686"/>
+<text x="250" y="543" font-family="sans-serif" font-size="13" text-anchor="start" fill="#172634">0  ·  tokens including cached input</text>
+</svg>

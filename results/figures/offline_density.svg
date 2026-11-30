@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 231" role="img">
+<title>Evidence bytes per 100 wire bytes</title><desc>Offline replay · 4 saved M1 trajectories. excerpt bytes per 100 runtime wire bytes.</desc>
+<rect width="860" height="231" fill="#fff"/>
+<text x="24" y="32" font-family="sans-serif" font-size="22" text-anchor="start" fill="#172634">Evidence bytes per 100 wire bytes</text>
+<text x="24" y="58" font-family="sans-serif" font-size="13" text-anchor="start" fill="#172634">Offline replay · 4 saved M1 trajectories</text>
+<text x="24" y="105" font-family="sans-serif" font-size="14" text-anchor="start" fill="#172634">Density</text>
+<text x="238" y="106" font-family="sans-serif" font-size="12" text-anchor="end" fill="#172634">v02</text>
+<rect x="250" y="92" width="209.834" height="18" fill="#48667f"/>
+<text x="468.8338025838468" y="106" font-family="sans-serif" font-size="13" text-anchor="start" fill="#172634">12.4</text>
+<text x="238" y="137" font-family="sans-serif" font-size="12" text-anchor="end" fill="#172634">v03</text>
+<rect x="250" y="123" width="500.000" height="18" fill="#9b6134"/>
+<text x="759.0" y="137" font-family="sans-serif" font-size="13" text-anchor="start" fill="#172634">29.6</text>
+<line x1="250" y1="87" x2="250" y2="143" stroke="#617686"/>
+<text x="250" y="182" font-family="sans-serif" font-size="13" text-anchor="start" fill="#172634">0  ·  excerpt bytes per 100 runtime wire bytes</text>
+</svg>

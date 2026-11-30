@@ -1,0 +1,56 @@
+{
+  "methods": {
+    "B4-v02": {
+      "tasks": 4,
+      "total_tokens": 1765824,
+      "uncached_input_tokens": 152038,
+      "uncached_total_tokens": 161088,
+      "memory_attempted_bytes": 13893,
+      "memory_confirmed_bytes": 11569,
+      "memory_uncertain_bytes": 2324,
+      "memory_confirmed_records": 11,
+      "automatic_deliveries": 0,
+      "resolved": 3,
+      "wall_seconds": 984.219,
+      "covered_proof_decisions": null,
+      "quality_exclusions": null
+    },
+    "M1-v02": {
+      "tasks": 4,
+      "total_tokens": 1947127,
+      "uncached_input_tokens": 193641,
+      "uncached_total_tokens": 203767,
+      "memory_attempted_bytes": 33729,
+      "memory_confirmed_bytes": 31405,
+      "memory_uncertain_bytes": 2324,
+      "memory_confirmed_records": 29,
+      "automatic_deliveries": 9,
+      "resolved": 3,
+      "wall_seconds": 1041.734,
+      "covered_proof_decisions": null,
+      "quality_exclusions": null
+    },
+    "M1-v03": {
+      "tasks": 4,
+      "total_tokens": 1439799,
+      "uncached_input_tokens": 198302,
+      "uncached_total_tokens": 206391,
+      "memory_attempted_bytes": 32504,
+      "memory_confirmed_bytes": 30180,
+      "memory_uncertain_bytes": 2324,
+      "memory_confirmed_records": 42,
+      "automatic_deliveries": 16,
+      "resolved": 3,
+      "wall_seconds": 1004.594,
+      "covered_proof_decisions": 141,
+      "quality_exclusions": 44
+    }
+  },
+  "common_predecessors": {
+    "tasks": 4,
+    "total_tokens": 208370,
+    "uncached_total_tokens": 87026
+  },
+  "total_reduction_v03_vs_B4_percent": 18.463051810372942,
+  "total_reduction_v03_vs_v02_percent": 26.05520852004004
+}

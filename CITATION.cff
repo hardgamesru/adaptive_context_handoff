@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using this metadata."
+title: "Adaptive Context Handoff (ACH)"
+type: software
+repository-code: "https://github.com/hardgamesru/adaptive_context_handoff"
+license: Apache-2.0
+authors:
+  - given-names: Andrei
+    family-names: Baldin

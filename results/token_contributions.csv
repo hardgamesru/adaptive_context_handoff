@@ -1,0 +1,13 @@
+instance,baseline,method,total_saved,uncached_total_saved
+sympy__sympy-18698,B4-v02,M1-v02,105127,-345
+sympy__sympy-18698,B4-v02,M1-v03,78219,-11381
+sympy__sympy-18698,M1-v02,M1-v03,-26908,-11036
+sympy__sympy-13031,B4-v02,M1-v02,-371623,-26791
+sympy__sympy-13031,B4-v02,M1-v03,190400,-16704
+sympy__sympy-13031,M1-v02,M1-v03,562023,10087
+sympy__sympy-13551,B4-v02,M1-v02,65043,-12653
+sympy__sympy-13551,B4-v02,M1-v03,50285,5613
+sympy__sympy-13551,M1-v02,M1-v03,-14758,18266
+sympy__sympy-13974,B4-v02,M1-v02,20150,-2890
+sympy__sympy-13974,B4-v02,M1-v03,7121,-22831
+sympy__sympy-13974,M1-v02,M1-v03,-13029,-19941

@@ -1,0 +1,2 @@
+# Preserve the exact bytes used by frozen source and result hashes.
+* -text

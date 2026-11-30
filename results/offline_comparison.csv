@@ -1,0 +1,5 @@
+arm,trajectory,excerpt_bytes,low_information_records,memory_bytes,nonempty_deliveries,nontrivial_excerpt_bytes,nontrivial_not_proven_duplicate_bytes,normal_packets_receipt_UNKNOWN,normal_trigger_packets_confirmed,proven_duplicate_bytes,proven_duplicate_records,records,triggers,units_coverage_UNKNOWN,retrieval_seconds
+v02,M1,3417,7,22886,14,3267,2845,54,33,422,2,23,35,16,0.9510059999811347
+v02,B4,2820,7,19548,12,2670,2670,93,0,0,0,20,33,15,0.920594399995025
+v03,M1,8898,0,30039,19,8898,8898,54,33,0,0,46,35,30,2.461950600005366
+v03,B4,10800,0,32732,19,10800,10800,93,0,0,0,48,33,32,2.471507299997029

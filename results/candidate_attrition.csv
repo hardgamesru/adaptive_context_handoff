@@ -1,0 +1,21 @@
+attempts,category,instance,note,order
+0,preparation_stop,pytest-dev__pytest-5840,Initial evaluator preparation guard,1
+0,preparation_stop,pytest-dev__pytest-7236,Initial evaluator preparation guard,2
+0,preparation_stop,pytest-dev__pytest-7324,Preparation interrupted before qualification,3
+1,checkpoint_technical_failure,pytest-dev__pytest-7571,,4
+1,checkpoint_technical_failure,pytest-dev__pytest-8399,,5
+0,preparation_stop,pytest-dev__pytest-10051,Pinned image acquisition timeout,6
+0,preparation_stop,pytest-dev__pytest-7490,Registry metadata connection reset,7
+1,resolved_checkpoint,pytest-dev__pytest-5809,,8
+1,checkpoint_technical_failure,pytest-dev__pytest-7521,,9
+1,resolved_checkpoint,pytest-dev__pytest-7432,,10
+4,qualified_triple,sympy__sympy-18698,,11
+0,preparation_stop,sympy__sympy-19040,Public/isolation qualification blocker,12
+4,qualified_triple,sympy__sympy-13031,,13
+4,qualified_triple,sympy__sympy-13551,,14
+1,resolved_checkpoint,sympy__sympy-13798,,15
+4,qualified_triple,sympy__sympy-13974,,16
+1,resolved_checkpoint,sympy__sympy-15599,,17
+1,resolved_checkpoint,sympy__sympy-20154,,18
+1,resolved_checkpoint,sympy__sympy-23413,,19
+1,resolved_checkpoint,sympy__sympy-24213,,20

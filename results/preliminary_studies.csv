@@ -1,0 +1,21 @@
+B4_official_resolved,M1_official_resolved,block_status,instance,qualification_note,recorded_complete_pair,series
+False,False,COMPLETE,pytest-dev__pytest-6197,,True,Series01
+False,False,COMPLETE,sympy__sympy-18199,,True,Series01
+False,False,COMPLETE,sphinx-doc__sphinx-9461,,True,Series01
+,,FAILED,django__django-11276,,False,Series01
+,False,FAILED,pylint-dev__pylint-4661,,False,Series01
+,,BLOCKED_PREPARATION,pydata__xarray-3305,,False,Series01
+,,BLOCKED_PREPARATION,astropy__astropy-13398,,False,Series01
+,,BLOCKED_PREPARATION,scikit-learn__scikit-learn-25747,,False,Series01
+,,BLOCKED_PREPARATION,matplotlib__matplotlib-22719,,False,Series01
+,,BLOCKED_PREPARATION,mwaskom__seaborn-3187,,False,Series01
+True,True,COMPLETE,pytest-dev__pytest-6197,,True,Series02
+False,False,COMPLETE,sympy__sympy-18199,,True,Series02
+True,False,COMPLETE,sphinx-doc__sphinx-9461,,True,Series02
+,,INELIGIBLE_CHECKPOINT,django__django-11276,,False,Series02
+False,False,COMPLETE,pylint-dev__pylint-4661,Collection confound: missing appdirs,True,Series02
+,,BLOCKED_PREPARATION,pydata__xarray-3305,,False,Series02
+,,BLOCKED_PREPARATION,astropy__astropy-13398,,False,Series02
+,,BLOCKED_PREPARATION,scikit-learn__scikit-learn-25747,,False,Series02
+,,BLOCKED_PREPARATION,matplotlib__matplotlib-22719,,False,Series02
+,,BLOCKED_PREPARATION,mwaskom__seaborn-3187,,False,Series02

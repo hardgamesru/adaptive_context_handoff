@@ -1,0 +1,32 @@
+{
+  "settings": {
+    "model": "gpt-6.2-sol",
+    "effort": "medium",
+    "serviceTier": "default",
+    "wallSeconds": 900,
+    "successorCodingCalls": 50,
+    "successorRetrievalCalls": 5,
+    "predecessorBarrier": 8,
+    "predecessorTotalCallGuard": 25,
+    "reservePercent": 0,
+    "reserveWindowDurationMins": 300
+  },
+  "memory": {
+    "total_memory_bytes": 12000,
+    "max_event_memory_bytes": 3500,
+    "max_record_bytes": 2400,
+    "max_records_per_event": 3,
+    "record_scale_bytes": 1024,
+    "reference_cap_bytes": 12000,
+    "query_char_cap": 1024,
+    "k1": 1.2,
+    "b": 0.75,
+    "auto_threshold": 0.2,
+    "version": "ach-v0.2"
+  },
+  "methods": [
+    "B4-v02",
+    "M1-v02",
+    "M1-v03"
+  ]
+}
